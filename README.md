@@ -1,5 +1,5 @@
-# Heaven Accepts IOUs / 渡劫那天，我把长老的饼抵给天道
+# 半张饼的小说 / Novels by B. Z. Bing
 
-Book One, in Chinese and English: https://peigen.company/novels/
+Read online: https://peigen.company/novels/
 
-© 2026 B. Z. Bing / 半张饼. All rights reserved.
+© 2026-2027 B. Z. Bing / 半张饼. All rights reserved.
